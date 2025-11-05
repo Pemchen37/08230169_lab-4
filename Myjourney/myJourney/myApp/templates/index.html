@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Learning Journey - Pema Rinchen</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        main {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        a.button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+        a.button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Learning Journey</h1>
+</header>
+
+<main>
+    <p>Welcome! I am <strong>Pema Rinchen</strong>, a student at <strong>Samtse College of Education</strong>. This page showcases my personal learning journey in web development using the Django framework.</p>
+
+    <p>When I first started learning Django, I focused on understanding the Model-View-Template (MVT) architecture. I learned how to create models to store and manage data, develop views to handle logic, and design templates to display content dynamically on the web.</p>
+
+    <p>Through this project, I created a personalized web application called <strong>myJourney</strong>. It includes pages that describe my learning milestones and provide information about myself. I learned how to route URLs properly, register models in the admin panel, and display database content dynamically on templates.</p>
+
+    <p>Working on this project also helped me gain hands-on experience with Python, HTML, CSS, and a bit of JavaScript for interactivity. I was able to see my progress come alive as I added more data and improved the layout of my web pages.</p>
+
+    <p>This project has strengthened my understanding of web development concepts and given me confidence to explore more advanced features in Django and other web technologies. It’s been an exciting step in my journey to becoming a competent web developer.</p>
+
+    <a href="{% url 'about' %}" class="button">Learn More About Me</a>
+</main>
+
+<script>
+    // JS: simple welcome message in console
+    window.onload = function() {
+        console.log("Welcome to Pema Rinchen's Learning Journey page!");
+    };
+</script>
+
+</body>
+</html>

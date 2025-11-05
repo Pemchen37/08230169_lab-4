@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Pema Rinchen</title>
+    <style>
+        body {
+            font-family: Georgia, serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            text-align: center;
+            padding: 25px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        main {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            margin-bottom: 20px;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        a.button {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #4CAF50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s ease;
+        }
+        a.button:hover {
+            background: #45a049;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>About Me</h1>
+</header>
+
+<main>
+    <p>Hello! My name is <strong>Pema Rinchen</strong>, and I am currently a student at <strong>Samtse College of Education</strong>. I am passionate about learning new technologies and exploring the world of web development.</p>
+
+    <p>During my studies, I have been particularly interested in creating web applications that are both functional and user-friendly. This personal project showcases my learning journey using Django, where I applied the Model-View-Template (MVT) architecture to build a simple web application.</p>
+
+    <p>Through this project, I learned how to structure web applications properly, create models for storing data, design dynamic templates, and implement interactive features using JavaScript. It has been an exciting experience to see my ideas come to life on the web!</p>
+
+    <p>Aside from coding, I enjoy reading, exploring new tools, and continuously improving my skills. My goal is to become a proficient web developer and create applications that can make a positive impact on users.</p>
+
+    <p>You can reach me at: <strong>Pemchen@3721gmail.com</strong></p>
+
+    <a href="{% url 'index' %}" class="button">Back to Learning Journey</a>
+</main>
+
+<script>
+    // Simple JS: show a welcome message in console
+    window.onload = function() {
+        console.log("Welcome to Pema Rinchen's About Me page!");
+    };
+</script>
+
+</body>
+</html>
